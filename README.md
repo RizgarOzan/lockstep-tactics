@@ -38,6 +38,8 @@ git clone https://github.com/RizgarOzan/lockstep-tactics && cd lockstep-tactics
 cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release && cmake --build build && ctest --test-dir build
 ```
 
+This builds the command-line tools used below (`build/replay`, `build/arena`, `build/probe`, `build/bench`) and runs the tests. The raylib viewer is opt-in, see [Build](#build).
+
 Contents: [What makes it deterministic](#what-makes-it-deterministic) ·
 [Why not …](#why-not-) · [How fast](#how-fast) ·
 [How the check works](#how-the-check-works) · [Build](#build) ·
